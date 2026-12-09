@@ -11,8 +11,11 @@ I work on **computer vision, deep learning and robot learning**, and I like proj
 
 | Project | What it does | Stack |
 |---|---|---|
+| [fashion-mnist-cnn](https://github.com/Mohamed301020/fashion-mnist-cnn) | CNN from scratch on Fashion-MNIST, comparison of 4 optimizers (93.2% test accuracy) | PyTorch |
+| [multimodal-fusion-benchmark](https://github.com/Mohamed301020/multimodal-fusion-benchmark) | When do early / late / intermediate fusion work? Controlled benchmark incl. XOR synergy & missing modalities | PyTorch, scikit-learn |
 | [DPO-imdb-reproduction](https://github.com/Mohamed301020/DPO-imdb-reproduction) | Reproduction of the DPO paper's IMDb experiment (GPT-2): DPO vs PPO, plus noisy preferences | PyTorch, Transformers |
 | [text-classification-bow](https://github.com/Mohamed301020/text-classification-bow) | Speaker recognition (Chirac/Mitterrand) & sentiment analysis with BoW / TF-IDF | scikit-learn, NLTK |
+| Rotifer counter *(ISIR lab, code not public)* | Automated rotifer counting: YOLOv5n detection on embedded hardware + Raspberry Pi 5 web interface | YOLOv5, Raspberry Pi |
 
 ## Tools
 
