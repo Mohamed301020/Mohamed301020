@@ -11,11 +11,8 @@ I work on **computer vision, deep learning and robot learning**, and I like proj
 
 | Project | What it does | Stack |
 |---|---|---|
-| rotifer-counter | Software layer for an automated rotifer-counting instrument (ISIR lab, Sorbonne) | Python, OpenCV |
-| multimodal-eval | When does a multimodal foundation model actually help? CLIP vs from-scratch fusion | PyTorch, CLIP |
-| dpo-policy | Direct Preference Optimization (Rafailov et al., 2023) applied to a control policy | PyTorch |
-| image-stitching | Harris/FAST keypoints, matching and panorama stitching from scratch | Python, NumPy |
-| nmf-source-separation | Audio source separation with non-negative matrix factorization | Python, librosa |
+| [DPO-imdb-reproduction](https://github.com/Mohamed301020/DPO-imdb-reproduction) | Reproduction of the DPO paper's IMDb experiment (GPT-2): DPO vs PPO, plus noisy preferences | PyTorch, Transformers |
+| [text-classification-bow](https://github.com/Mohamed301020/text-classification-bow) | Speaker recognition (Chirac/Mitterrand) & sentiment analysis with BoW / TF-IDF | scikit-learn, NLTK |
 
 ## Tools
 
