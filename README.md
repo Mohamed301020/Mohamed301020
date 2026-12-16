@@ -16,6 +16,7 @@ I work on **computer vision, deep learning and robot learning**, and I like proj
 | [DPO-imdb-reproduction](https://github.com/Mohamed301020/DPO-imdb-reproduction) | Reproduction of the DPO paper's IMDb experiment (GPT-2): DPO vs PPO, plus noisy preferences | PyTorch, Transformers |
 | [text-classification-bow](https://github.com/Mohamed301020/text-classification-bow) | Speaker recognition (Chirac/Mitterrand) & sentiment analysis with BoW / TF-IDF | scikit-learn, NLTK |
 | Rotifer counter *(ISIR lab, code not public)* | Automated rotifer counting: YOLOv5n detection on embedded hardware + Raspberry Pi 5 web interface | YOLOv5, Raspberry Pi |
+| [vit-reproduction](https://github.com/Mohamed301020/vit-reproduction) | Vision Transformer reproduction with a from-scratch encoder: 92.5% on CIFAR-100 (ViT-B/32), work in progress | PyTorch, timm |
 
 ## Tools
 
